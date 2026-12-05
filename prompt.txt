@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "Bitcoin Closing Price on 7 December" (u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) — one exact Bitcoin price in USD for the Binance BTC/USDT daily close on 7 December 2026 plus one sentence of concrete reasoning, written by main.py to /output/entry.txt. Built with the brainstorming skill (reasoning angle), the live market researched first (5 Dec flash crash to $40,833, $3.79B liquidations, bounce steadied mid-$44,000s), and the make_fun_submission_preflight skill (stdlib-only entrypoint, clean-dir test with third-party imports blocked, kit check before submit).
